@@ -1,0 +1,13 @@
+.container-fluid {
+    display: flex;
+  }
+  
+  app-sidenav {
+    flex: 0 0 250px;  /* Adjust the width of your sidenav */
+  }
+  
+  .content {
+    flex: 1;
+    padding: 20px;
+  }
+  

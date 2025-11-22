@@ -1,0 +1,20 @@
+
+<button (click)="openAddProductDialog()">ADD Item</button>
+<div class="container">
+  <div class="main-content">
+    <div class="d-flex flex-row justify-content-evenly flex-wrap">
+        <div class="m-3" *ngFor="let food of allFoods | async">
+            <app-product-item [product]="food"></app-product-item>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+
+  <app-add-product-form 
+  *ngIf="visible"
+  [visible]="visible" 
+  (hideDialog)="visible = false"
+  (formSubmited)="productAdded($event)"
+  ></app-add-product-form>

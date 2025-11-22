@@ -1,0 +1,32 @@
+<p-dialog header="Header" [modal]="true" [(visible)]="visible" [style]="{width: '30vw'}" (onHide)="hideDialog.emit()">
+<div>
+    <form [formGroup]="productForm">
+        <div>
+            <input id="Title" pInputText  formControlName="name" placeholder="Name" />
+        </div>
+      
+        <div>
+            <p-dropdown [appendTo]="'body'" id="Type" [options]="types" formControlName="type"></p-dropdown>
+        </div>
+    
+        <div>
+            <input id="Price" pInputText  formControlName="quantity" placeholder="Quantity" />
+        </div>
+
+        <div>
+            <input id="Price" pInputText  formControlName="price" placeholder="Price" />
+        </div>
+        
+    <div>
+        <input id="Price" pInputText  formControlName="price" placeholder="Price" />
+    </div>
+
+    <div>
+        <input id="initial-price" pInputText  formControlName="initialPrice" placeholder="Initial Price" />
+    </div>
+      </form>
+</div>
+<p-footer>
+    <p-button (onClick)="submit()">Add</p-button>
+</p-footer>
+</p-dialog>
